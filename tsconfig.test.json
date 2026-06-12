@@ -1,0 +1,10 @@
+{
+  "//": "Type-check khusus file test (Node), terpisah dari app. Test memakai node:fs/url/path untuk memuat JSON, yang bukan bagian runtime React Native.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["src/**/__tests__/**/*.ts"],
+  "exclude": []
+}

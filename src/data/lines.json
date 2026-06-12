@@ -1,0 +1,70 @@
+{
+  "_comment": "Definisi jalur KRL. 'stations' = urutan kode stasiun (mengacu stations.json) dari ujung ke ujung. Index array dipakai untuk fitur 'N stasiun sebelum tujuan'.",
+  "lines": [
+    {
+      "id": "bogor",
+      "name": "Commuter Line Bogor (Jakarta Kota – Bogor)",
+      "color": "#E5002B",
+      "stations": [
+        "JAKK", "JAYA", "MGB", "SAW", "JUA", "GMR", "GDD", "CKI", "MRI",
+        "TEBE", "CW", "DU", "PSMB", "PSM", "TEB", "LNA", "UP", "UI",
+        "PNM", "DPB", "DP", "CTA", "BJD", "CLT", "BOO"
+      ]
+    },
+    {
+      "id": "nambo",
+      "name": "Commuter Line Nambo (cabang via Citayam)",
+      "color": "#E5002B",
+      "_note": "Cabang dari jalur Bogor di Citayam menuju Nambo. Data stasiun Nambo belum dimasukkan — TODO.",
+      "stations": [
+        "JAKK", "JAYA", "MGB", "SAW", "JUA", "GMR", "GDD", "CKI", "MRI",
+        "TEBE", "CW", "DU", "PSMB", "PSM", "TEB", "LNA", "UP", "UI",
+        "PNM", "DPB", "DP", "CTA"
+      ]
+    },
+    {
+      "id": "cikarang_full",
+      "name": "Commuter Line Cikarang (lintas Manggarai – Cikarang)",
+      "color": "#00A0E3",
+      "_note": "Jalur loop via Manggarai & Pasar Senen. Versi sederhana: Manggarai -> Cikarang via Jatinegara.",
+      "stations": [
+        "MRI", "JNG", "KLD", "BUA", "KLDB", "CUK", "KRI", "BKS",
+        "BKST", "TLM", "CBT", "MTU", "CKR"
+      ]
+    },
+    {
+      "id": "rangkasbitung",
+      "name": "Commuter Line Rangkasbitung (Tanah Abang – Rangkasbitung)",
+      "color": "#F5A800",
+      "stations": [
+        "THB", "PALM", "KBY", "PSE", "RU", "SRP", "CSK", "CC", "PRP",
+        "CRB", "DAU", "TGS", "TKT", "MJ", "CTR", "RK"
+      ]
+    },
+    {
+      "id": "tangerang",
+      "name": "Commuter Line Tangerang (Duri – Tangerang)",
+      "color": "#A6743A",
+      "stations": [
+        "DRN", "GROG", "PSING", "TKO", "BOI", "RW", "KDS", "PI", "BPR", "TNG"
+      ]
+    },
+    {
+      "id": "tanjungpriuk",
+      "name": "Commuter Line Tanjung Priuk (Jakarta Kota – Tanjung Priuk)",
+      "color": "#EE3D8F",
+      "stations": [
+        "JAKK", "KPB", "ANK", "TPK"
+      ]
+    },
+    {
+      "id": "yogya_solo",
+      "name": "Commuter Line Yogyakarta (Yogyakarta – Palur/Solo)",
+      "color": "#DD0000",
+      "stations": [
+        "YK", "LPN", "MGW", "BBN", "SRW", "KT", "CE", "DL", "GW",
+        "PWS", "SLO", "PL", "PWD"
+      ]
+    }
+  ]
+}
